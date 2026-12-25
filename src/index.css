@@ -1,0 +1,36 @@
+:root { --bg:#eef2f0; --surface:#fff; --ink:#172321; --muted:#566864; --nest:#14433d; --yolk:#ffc83d; --danger:#b3261e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 'Atkinson Hyperlegible', system-ui, sans-serif; }
+h1,h2,h3,.brand { font-family:'Bricolage Grotesque', system-ui, sans-serif; line-height:1.2; }
+a { color:var(--nest); }
+button,input,textarea { font:inherit; border-radius:8px; border:1px solid #b9c7c3; padding:.5rem .8rem; }
+button { background:var(--surface); color:var(--ink); cursor:pointer; }
+:focus-visible { outline:3px solid #2f8f82; outline-offset:2px; }
+.primary { background:var(--yolk); border-color:var(--yolk); font-weight:700; }
+.danger, .error { color:var(--danger); }
+.navbar { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; padding:.9rem 1.25rem; background:var(--nest); }
+.brand { color:var(--yolk); font-size:1.5rem; font-weight:700; text-decoration:none; }
+.search { flex:1; min-width:10rem; max-width:28rem; margin-left:auto; }
+.layout { display:grid; grid-template-columns:13rem 1fr; min-height:calc(100vh - 70px); }
+.sidebar { display:flex; flex-direction:column; gap:.25rem; padding:1.25rem .75rem; }
+.sidebar a { display:flex; justify-content:space-between; gap:.75rem; padding:.55rem .8rem; border-radius:8px; text-decoration:none; }
+.sidebar a.active { background:var(--nest); color:#fff; }
+main { padding:1.25rem; min-width:0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(15rem,1fr)); gap:1rem; }
+.card { display:flex; flex-direction:column; background:var(--surface); padding:1rem; border-radius:4px 18px 4px 4px; border-top:5px solid var(--nest); }
+.card.pinned { border-top-color:var(--yolk); }
+.card h3 { margin:0; overflow-wrap:anywhere; }
+.card p { white-space:pre-wrap; overflow-wrap:anywhere; flex:1; display:-webkit-box; -webkit-line-clamp:6; -webkit-box-orient:vertical; overflow:hidden; }
+time { color:var(--muted); font-size:.85rem; }
+.actions { display:flex; gap:.5rem; justify-content:flex-end; margin-top:.75rem; }
+.empty { text-align:center; padding:3rem 1rem; }
+dialog { width:min(32rem,92vw); border:0; border-radius:14px; padding:1.5rem; }
+dialog::backdrop { background:rgb(10 35 31 / .6); }
+label { display:block; margin-bottom:.8rem; font-weight:700; }
+label input, label textarea { display:block; width:100%; margin-top:.25rem; font-weight:400; }
+@media (max-width:640px) {
+  .layout { display:block; }
+  .sidebar { flex-direction:row; flex-wrap:wrap; padding:.75rem; }
+  .search { order:3; flex-basis:100%; max-width:none; }
+  .navbar .primary { margin-left:auto; }
+}
