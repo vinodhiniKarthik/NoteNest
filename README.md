@@ -152,3 +152,10 @@ GitHub: [vinodhiniKarthik](https://github.com/vinodhiniKarthik)
 ## Internship
 
 Developed as part of the **Web Development Internship at Codomax Digital Solutions**.
+## Application Screenshots
+
+### All Notes
+![All Notes](screenshots/Allnotes.png)
+
+### Pinned Notes
+![Pinned Notes](screenshots/Pinned.png)
